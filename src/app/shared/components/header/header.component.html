@@ -1,0 +1,42 @@
+<header class="header">
+
+  <a class="brand" href="/" aria-label="portfolio">
+    <img src="assets/icons/file.svg" alt="" width="34" height="34">
+    <img src="assets/icons/kranthi.svg" alt="" width="134" height="134">
+  </a>
+
+  <nav class="header-actions" aria-label="preferences">
+    <div class="theme-switcher" role="group" aria-label="Theme">
+      <button type="button" class="theme-button" [class.active]="theme === 'light'" (click)="setTheme('light')"
+        aria-label="light theme" title="Light theme">
+        <img src="assets/icons/light_mode.svg" alt="" width="24" height="24">
+      </button>
+      <button type="button" class="theme-button" [class.active]="theme === 'system'" (click)="setTheme('system')"
+        aria-label="system theme" title="System theme">
+        <img src="assets/icons/computer.svg" alt="" width="24" height="24">
+      </button>
+      <button type="button" class="theme-button" [class.active]="theme === 'dark'" (click)="setTheme('dark')"
+        aria-label="dark theme" title="Dark theme">
+        <img src="assets/icons/dark_mode.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+
+    <label class="language-picker" for="language-select">
+      <span class="visually-hidden">Language</span>
+      <img src="assets/icons/language.svg" alt="" width="24" height="24">
+      <!--select id="language-select" [value]="language" (change)="setLanguage($any($event.target).value)">
+        <option [value]="language">{{ 'language.label' | translate }}</option>
+      </select-->
+      <!--select [(ngModel)]="selectedLanguage">
+        <option *ngFor="let language of languages" [value]="language.code">
+          {{ language.nativeName }}
+        </option>
+      </select-->
+    </label>
+
+    <a class="github-link" href="https://github.com/Kranthi0307" target="_blank" rel="noopener noreferrer"
+      aria-label="GitHub profile" title="GitHub">
+      <img src="assets/icons/github.svg" alt="" width="28" height="28">
+    </a>
+  </nav>
+</header>
