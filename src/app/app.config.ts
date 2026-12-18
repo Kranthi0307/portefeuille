@@ -10,7 +10,6 @@ import { routes } from './app.routes';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideZoneChangeDetection({ eventCoalescing: true }),
-    { provide: LocationStrategy, useClass: HashLocationStrategy },
     provideAnimations(),
     provideRouter(routes),
     provideHttpClient(),
