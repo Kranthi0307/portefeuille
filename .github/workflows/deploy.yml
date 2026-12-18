@@ -3,7 +3,7 @@ name: Going live!...
 on:
   push:
     branches:
-      - main
+      - feature/initial-version
   workflow_dispatch:
   schedule:
     - cron: "*/5 * * * *"
