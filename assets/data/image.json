@@ -1,0 +1,12 @@
+[
+  {
+    "url": "./assets/imgs/projects-home.png",
+    "title": "Projects",
+    "route": "projects"
+  },
+  {
+    "url": "./assets/imgs/skills-home.png",
+    "title": "Skills",
+    "route":"skills"
+  }
+]
