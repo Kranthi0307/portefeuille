@@ -1,9 +1,9 @@
-name: Going live!...
+name: Deploying angular-material-version...
 
 on:
   push:
     branches:
-      - main
+      - feature/angular-material-version
   workflow_dispatch:
   schedule:
     - cron: "*/5 * * * *"
@@ -27,6 +27,9 @@ jobs:
 
       - name: Build latest repository
         run: npm run build -- --configuration production --base-href=/portefeuille/
+
+      - name: Create GitHub Pages 404 fallback
+        run: cp dist/portefeuille/browser/index.html dist/portefeuille/browser/404.html
 
       - name: Deploying to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
