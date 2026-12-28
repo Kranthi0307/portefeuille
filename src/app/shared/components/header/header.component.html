@@ -1,1 +1,40 @@
-<p>header works!</p>
+<header class="header">
+  <div class="header_inner">
+    <nav class="header_left" aria-label="dashbaord">
+      <a class="header_logo" routerLink="/dashboard" aria-label="home-title">
+        <picture>
+          <source media="(min-width: 1100px)" srcset="./assets/logos/kranthi_annapureddy.svg">
+          <source media="(min-width: 600px)" srcset="./assets/logos/kranthi.svg">
+          <img src="./assets/logos/ka.svg" alt="home-title">
+        </picture>
+      </a>
+
+      <a class="header_link" routerLink="/projects">
+        Projects
+      </a>
+    </nav>
+
+    <div class="header_actions">
+      <div class="theme-picker" role="radiogroup" aria-label="theme">
+        <button type="button" class="theme-picker_option" [class.theme-picker_option--active]="theme === 'dark'"
+          role="radio" [attr.aria-checked]="theme === 'dark'" aria-label="dark-theme" (click)="setTheme('dark')">
+          <img src="./assets/icons/dark_mode.svg" alt="">
+        </button>
+        <button type="button" class="theme-picker_option" [class.theme-picker_option--active]="theme === 'system'"
+          role="radio" [attr.aria-checked]="theme === 'system'" aria-label="system-theme"
+          (click)="setTheme('system')">
+          <img src="./assets/icons/computer.svg" alt="">
+        </button>
+        <button type="button" class="theme-picker_option" [class.theme-picker_option--active]="theme === 'light'"
+          role="radio" [attr.aria-checked]="theme === 'light'" aria-label="light-theme" (click)="setTheme('light')">
+          <img src="./assets/icons/light_mode.svg" alt="">
+        </button>
+      </div>
+
+      <a class="github-link" [href]="git_hub_url" target="_blank"
+        rel="noopener noreferrer" aria-label="portefeuille-repository">
+        <img src="./assets/icons/github.svg" alt="">
+      </a>
+    </div>
+  </div>
+</header>
