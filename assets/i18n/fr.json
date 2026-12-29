@@ -1,7 +1,13 @@
 {
-  "language.label": "Français",
-  "view.title.projects": "Projets",
-  "view.title.not-found": "Page introuvable",
-  "view.message.not-found": "La page que vous recherchez n’existe pas ou a peut-être été déplacée.",
-  "view.action.go-to-dashboard": "Aller au tableau de bord"
+  "nav": {
+    "home": "Accueil",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "education": "Formation",
+    "experience": "Expérience",
+    "close": "Fermer"
+  },
+  "language": {
+    "label": "Langue"
+  }
 }
