@@ -1,13 +1,7 @@
 {
-  "nav": {
-    "home": "Inicio",
-    "skills": "Habilidades",
-    "projects": "Proyectos",
-    "education": "Educación",
-    "experience": "Experiencia",
-    "close": "Cerrar"
-  },
-  "language": {
-    "label": "Idioma"
-  }
+  "language.label": "Español",
+  "view.title.projects": "Proyectos",
+  "view.title.not-found": "Página no encontrada",
+  "view.message.not-found": "La página que buscas no existe o puede haber sido movida.",
+  "view.action.go-to-dashboard": "Ir al panel de control"
 }
