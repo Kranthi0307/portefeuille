@@ -1,1 +1,45 @@
-<p>dashboard works with language {{ 'language.label' | translate }}</p>
+<main class="dashboard">
+  <div class="dashboard_intro">
+    <form class="search" role="search" (submit)="$event.preventDefault()">
+      <label class="visually-hidden" for="faq-search">{{ 'view.label.search-faqs' | translate }}</label>
+      <div class="search_box">
+        <img class="search_icon" src="./assets/icons/search.svg" alt="">
+        <input id="faq-search" type="search" [placeholder]="'view.placeholder.search' | translate" autocomplete="off"
+          [value]="searchQuery" (input)="onSearchInput($event)">
+        <button class="search_button" type="submit" [attr.aria-label]="'view.action.search' | translate">
+          <span>{{ 'view.action.search' | translate }}</span>
+          <img src="./assets/icons/search.svg" alt="">
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="faq_heading">
+      <h2 id="faq-title">{{ 'view.title.faq' | translate }}</h2>
+    </div>
+
+    <div class="faq_list">
+      @for (faq of faqs; track faq.id; let index = $index) {
+      <article class="faq_item" [class.faq_item--open]="openFaqId === faq.id">
+        <h3>
+          <button class="faq_toggle" type="button" [attr.aria-expanded]="openFaqId === faq.id"
+            [attr.aria-controls]="'faq-answer-' + faq.id" (click)="toggleFaq(faq.id)">
+            <span class="faq_question">{{ faq.question }}</span>
+            <span class="faq_chevron" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="faq_answer" [id]="'faq-answer-' + faq.id" [hidden]="openFaqId !== faq.id">
+          <p>{{ faq.answer }}</p>
+        </div>
+      </article>
+      }
+    </div>
+    <p class="faq_note">
+      {{ 'view.message.faq-note-before' | translate }}&nbsp;
+      <a routerLink="/projects">
+        {{ 'view.title.projects' | translate }}
+      </a>&nbsp;{{ 'view.message.faq-note-after' | translate }}
+    </p>
+  </section>
+</main>
