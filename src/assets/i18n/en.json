@@ -1,6 +1,12 @@
 {
   "language.label": "English",
   "view.title.projects": "Projects",
+  "view.title.faq": "Frequently Asked Questions",
+  "view.placeholder.search": "Search or Ask me!",
+  "view.label.search-faqs": "Search frequently asked questions",
+  "view.action.search": "Search",
+  "view.message.faq-note-before": "Still curious? Explore the",
+  "view.message.faq-note-after": "page to see what I’ve been building.",
   "view.title.not-found": "Page not found",
   "view.message.not-found": "The page you’re looking for doesn’t exist or may have been moved.",
   "view.action.go-to-dashboard": "Go to dashboard"

@@ -1,6 +1,12 @@
 {
   "language.label": "Español",
   "view.title.projects": "Proyectos",
+  "view.title.faq": "Preguntas frecuentes",
+  "view.placeholder.search": "¡Busca o pregúntame!",
+  "view.label.search-faqs": "Buscar preguntas frecuentes",
+  "view.action.search": "Buscar",
+  "view.message.faq-note-before": "¿Aún tienes curiosidad? Explora mis",
+  "view.message.faq-note-after": "para ver lo que he estado creando.",
   "view.title.not-found": "Página no encontrada",
   "view.message.not-found": "La página que buscas no existe o puede haber sido movida.",
   "view.action.go-to-dashboard": "Ir al panel de control"
