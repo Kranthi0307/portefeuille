@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>README.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> or <div class="page"></div> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="shared-service">Shared Service</h1>
+<p><img src="https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&amp;logoColor=white" alt="Java 17">
+<img src="https://img.shields.io/badge/Spring_Boot-3.5.5-6DB33F?logo=springboot&amp;logoColor=white" alt="Spring Boot 3.5.5">
+<img src="https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&amp;logoColor=white" alt="Build: Maven">
+<img src="https://img.shields.io/badge/Packaging-JAR-4B5563" alt="Packaging: JAR"></p>
+<p>A reusable Java library for sharing common Spring components, configuration properties, tenant-context utilities, and
+persistence helpers across services.</p>
+<h2 id="overview">Overview</h2>
+<p>This library packages code intended to reduce duplication across the Spring services I build. It is distributed as a JAR
+and uses Spring Boot auto-configuration to register selected components in Servlet/Reactive-based applications.</p>
+<p>The library provides shared building blocks; consuming services remain responsible for their application-specific
+security, API behavior, persistence setup, and configuration.</p>
+<h2 id="purpose">Purpose</h2>
+<p>When multiple services need the same common capabilities, teams can end up building and maintaining them separately.
+This project brings selected shared components into one reusable library, making them easier to apply consistently and
+update in one place. It provides common building blocks; each service still controls its own business rules and
+security.</p>
+<h2 id="features">Features</h2>
+<ul>
+<li><strong>Spring Boot auto-configuration</strong> for selected Servlet/Reactive application components and configuration properties.</li>
+<li><strong>Tenant context utilities</strong> using a <code>ThreadLocal</code> to make request-scoped user and tenant information available to
+downstream code.</li>
+<li><strong>Hibernate tenant identifier resolution</strong> based on the current tenant context, with a fallback identifier during
+application startup.</li>
+<li><strong>JPA auditing base classes and listeners</strong> for creation and update timestamps and usernames.</li>
+<li><strong>Reusable types and utilities</strong>, including response and user-information records, validation-group markers,
+date/string helpers, and custom exception types.</li>
+</ul>
+<h3 id="scope-and-limitations">Scope and limitations</h3>
+<ul>
+<li>Reactive/WebFlux support is not implemented, to use <code>ThreadLocal</code>.</li>
+<li>This library does not provide API endpoints or a global HTTP exception handler.</li>
+<li>Configuration-property records are provided, but defining a property does not by itself configure a corresponding
+security or CORS policy.</li>
+<li>The tenant filter is not an authentication mechanism. Review its behavior and integration with the consuming
+application before enabling it.</li>
+<li>The repository does not currently contain test sources.</li>
+</ul>
+<h2 id="architecture">Architecture</h2>
+<p>In a Servlet application, the tenant-related components can work together as follows. The host application is
+responsible for supplying appropriate request identity and tenant information and integrating the filter with its
+request-processing setup.</p>
+<p><code>TenantIdentifierResolver</code> returns the startup fallback tenant identifier before the application context is initialized.
+At runtime, it obtains the tenant identifier from <code>UserInfoContext</code>; if there is no tenant in the context, it throws an
+<code>IllegalStateException</code>.</p>
+<h2 id="technology-stack">Technology stack</h2>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Version / role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Java</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Spring Boot</td>
+<td>3.5.5</td>
+</tr>
+<tr>
+<td>Maven</td>
+<td>Build and dependency management</td>
+</tr>
+<tr>
+<td>Spring MVC / Servlet</td>
+<td>Servlet-specific auto-configuration and filter</td>
+</tr>
+<tr>
+<td>Hibernate / JPA</td>
+<td>Tenant identifier resolution and entity lifecycle callbacks</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>The project has not been tested against additional Java or Spring Boot versions.</p>
+</blockquote>
+<h2 id="project-structure">Project structure</h2>
+<pre class="hljs"><code><div>src/main/java/com/.../
+├── components/   # Application lifecycle and Hibernate tenant resolution
+├── config/       # Spring Boot auto-configuration
+├── contexts/     # Thread-local user and tenant context
+├── domains/      # Shared records and response types
+├── enums/        # Shared enumerations
+├── exceptions/   # Custom runtime exception hierarchy
+├── filters/      # Servlet tenant filter
+├── listeners/    # JPA lifecycle callbacks
+├── models/       # JPA mapped superclasses for audit fields
+├── properties/   # Typed configuration properties
+├── services/     # Shared service components
+├── utils/        # Constants and date/string utilities
+└── validation/   # Validation groups
+
+src/main/resources/META-INF/spring/
+└── org.springframework.boot.autoconfigure.AutoConfiguration.imports
+
+docs/             # Component and package notes
+</div></code></pre>
+<h2 id="prerequisites">Prerequisites</h2>
+<ul>
+<li>JDK 17</li>
+<li>A shell that can run the Maven wrapper</li>
+</ul>
+<h2 id="build-and-test">Build and test</h2>
+<p>Build the JAR locally:</p>
+<pre class="hljs"><code><div>mvn clean package
+</div></code></pre>
+<p>To install the artifact into your local Maven repository for use by another local project:</p>
+<pre class="hljs"><code><div>mvn clean install
+</div></code></pre>
+<p>The Maven coordinates declared by this project are:</p>
+<pre class="hljs"><code><div>com.kranthi:shared-service:1.2.0
+</div></code></pre>
+<p>A local consumer can then declare the dependency in its <code>pom.xml</code>:</p>
+<pre class="hljs"><code><div>
+<span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>com.kranthi<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>shared-service<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">version</span>&gt;</span>1.2.0<span class="hljs-tag">&lt;/<span class="hljs-name">version</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span>
+</div></code></pre>
+<h2 id="configuration">Configuration</h2>
+<p>The auto-configuration enables these typed property groups:</p>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>config.web</code></td>
+<td>Public and administrative endpoint path patterns</td>
+</tr>
+<tr>
+<td><code>config.others</code></td>
+<td>Development mode and tenant-related settings</td>
+</tr>
+<tr>
+<td><code>config.cors</code></td>
+<td>CORS-related property values</td>
+</tr>
+</tbody>
+</table>
+<p>Example configuration using safe, illustrative values:</p>
+<pre class="hljs"><code><div><span class="hljs-attr">config:</span>
+  <span class="hljs-attr">others:</span>
+    <span class="hljs-attr">dev-mode:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">tenant-id:</span> <span class="hljs-number">1</span>
+    <span class="hljs-attr">tenant-enabled:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">tenant-excluded-paths:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">/actuator/health</span>
+  <span class="hljs-attr">cors:</span>
+    <span class="hljs-attr">allowed-origins:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">https://example.com</span>
+    <span class="hljs-attr">allowed-methods:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">GET</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">POST</span>
+    <span class="hljs-attr">allowed-headers:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">Authorization</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">Content-Type</span>
+    <span class="hljs-attr">exposed-headers:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">Authorization</span>
+    <span class="hljs-attr">allow-credentials:</span> <span class="hljs-literal">true</span>
+    <span class="hljs-attr">max-age:</span> <span class="hljs-number">3600</span>
+</div></code></pre>
+<p>Property defaults are defined in the library and can vary by version. Set values explicitly for the consuming service
+rather than relying on defaults.</p>
+<blockquote>
+<p><strong>Tenant filter caution:</strong> The Servlet tenant filter uses the configured development-mode and tenant settings and
+supplies a development username. Do not treat it as production authentication or authorization. Check the filter’s
+registration and ordering in the host application, and use the host application’s security configuration for access
+control.</p>
+</blockquote>
+<p><code>UserInfoContext</code> uses a thread-local value. Code that sets the context must ensure it is cleared when processing
+finishes; the provided tenant filter clears it in a <code>finally</code> block.</p>
+<h2 id="persistence-helpers">Persistence helpers</h2>
+<p>The <code>Events</code> mapped superclass provides <code>created_at</code> and <code>updated_at</code> fields, populated by a JPA lifecycle listener.
+<code>EventInfo</code> extends it with <code>created_by</code> and <code>updated_by</code>, populated from <code>UserInfoContext</code>.</p>
+<p>These are reusable base classes, not concrete entities. Consuming applications provide their own entities, repositories,
+database configuration, and schema management.</p>
+<h2 id="version-history">Version history</h2>
+<h3 id="v120">v1.2.0</h3>
+<p>This release included:</p>
+<ul>
+<li><strong>Auto-configuration for Servlet/Reactive applications:</strong> Registers the startup component and shared service, and
+conditionally provides tenant-related beans when tenant support is enabled.</li>
+<li><strong>Tenant context and Hibernate integration:</strong> Provides <code>UserInfoContext</code> and <code>TenantIdentifierResolver</code> for resolving
+the current tenant from thread-bound context.</li>
+<li><strong>Servlet tenant filter:</strong> Provides a filter that sets development tenant context when development mode is enabled. It
+is not an authentication mechanism; consuming applications must configure security and filter integration
+appropriately.</li>
+<li><strong>Shared data types:</strong> Includes <code>ResponseRecord&lt;T&gt;</code> and <code>UserInfo</code>.</li>
+<li><strong>JPA audit base classes:</strong> Includes <code>Events</code> and <code>EventInfo</code> with lifecycle listeners for timestamps and username
+fields.</li>
+<li><strong>Configuration properties:</strong> Includes <code>SharedWebProperties</code>, <code>SharedDevProperties</code>, and <code>SharedCorsProperties</code>.</li>
+<li><strong>Shared exception types:</strong> Includes <code>BaseException</code> and domain-specific subclasses.</li>
+<li><strong>Validation markers and utilities:</strong> Includes create/update validation groups, constants, and date/string helper
+methods.</li>
+</ul>
+
+</body>
+</html>
