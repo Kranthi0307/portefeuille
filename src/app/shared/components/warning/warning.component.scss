@@ -1,0 +1,41 @@
+:host {
+  display: block;
+}
+
+.warning {
+  box-sizing: border-box;
+  min-height: calc(100vh - 56px);
+  display: grid;
+  place-items: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.warning_content {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  width: min(100%, 520px);
+}
+
+.warning_spinner {
+  --mdc-circular-progress-active-indicator-color: #2563eb;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 5vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+:host-context(html[data-theme='dark']) p {
+  color: #94a3b8;
+}
