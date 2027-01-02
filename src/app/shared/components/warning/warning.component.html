@@ -1,0 +1,12 @@
+@if (is_warning) {
+  <main class="warning" aria-labelledby="warning-title">
+    <div class="warning_content">
+      <mat-spinner class="warning_spinner" diameter="56" strokeWidth="5"
+        [attr.aria-label]="'view.label.loading-portfolio-data' | translate"></mat-spinner>
+      <div class="warning_message" role="status" aria-live="polite" aria-atomic="true">
+        <h1 id="warning-title">{{ 'view.title.initializing-environment' | translate }}</h1>
+        <p>{{ 'view.message.fetching-portfolio-data' | translate }}</p>
+      </div>
+    </div>
+  </main>
+}

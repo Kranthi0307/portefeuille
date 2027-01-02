@@ -1,0 +1,8 @@
+@if (is_error) {
+  <main class="error" aria-labelledby="error-title">
+    <div class="error_content" role="alert" aria-live="assertive" aria-atomic="true">
+      <h1 id="error-title">{{ 'view.title.service-unavailable' | translate }}</h1>
+      <p>{{ 'view.message.service-unavailable' | translate }}</p>
+    </div>
+  </main>
+}

@@ -9,5 +9,10 @@
   "view.message.faq-note-after": "page to see what I’ve been building.",
   "view.title.not-found": "Page not found",
   "view.message.not-found": "The page you’re looking for doesn’t exist or may have been moved.",
-  "view.action.go-to-dashboard": "Go to dashboard"
+  "view.action.go-to-dashboard": "Go to dashboard",
+  "view.title.initializing-environment": "Initializing environment",
+  "view.message.fetching-portfolio-data": "Fetching latest data from our cloud services. Please stand by while the secure instance establishes a connection (this may take up to 60 seconds).",
+  "view.label.loading-portfolio-data": "Loading portfolio data",
+  "view.title.service-unavailable": "Service Temporarily Unavailable",
+  "view.message.service-unavailable": "We are unable to retrieve portfolio data at this time. The core API may be undergoing routine maintenance. Please refresh the page or try again shortly."
 }

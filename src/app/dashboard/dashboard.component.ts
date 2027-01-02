@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
-import { Faq } from '../shared/models/faq';
 import { DEFAULT_FAQS } from '../shared/constants/default_faqs';
 
 @Component({

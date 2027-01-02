@@ -1,1 +1,7 @@
-<p>projects works with language {{ 'language.label' | translate }}</p>
+@if (is_warning) {
+  <app-warning [is_warning]="is_warning"></app-warning>
+} @else if (is_service_unavailable) {
+  <app-error [is_error]="is_service_unavailable"></app-error>
+} @else {
+  <p>projects works with language {{ 'language.label' | translate }}</p>
+}
