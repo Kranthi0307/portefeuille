@@ -1,0 +1,18 @@
+{
+  "language.label": "Deutsch",
+  "view.title.projects": "Projekte",
+  "view.title.faq": "Häufig gestellte Fragen",
+  "view.placeholder.search": "Suchen oder mich fragen!",
+  "view.label.search-faqs": "Häufig gestellte Fragen durchsuchen",
+  "view.action.search": "Suchen",
+  "view.message.faq-note-before": "Noch neugierig? Entdecken Sie meine",
+  "view.message.faq-note-after": "und erfahren Sie, woran ich gearbeitet habe.",
+  "view.title.not-found": "Seite nicht gefunden",
+  "view.message.not-found": "Die Seite, die Sie suchen, existiert nicht oder wurde möglicherweise verschoben.",
+  "view.action.go-to-dashboard": "Zum Dashboard gehen",
+  "view.title.initializing-environment": "Umgebung wird initialisiert",
+  "view.message.fetching-portfolio-data": "Die neuesten Daten werden von unseren Cloud-Diensten abgerufen. Bitte warten Sie, während die sichere Instanz eine Verbindung herstellt (dies kann bis zu 60 Sekunden dauern).",
+  "view.label.loading-portfolio-data": "Portfoliodaten werden geladen",
+  "view.title.service-unavailable": "Dienst vorübergehend nicht verfügbar",
+  "view.message.service-unavailable": "Die Portfoliodaten können derzeit nicht abgerufen werden. Die Kern-API wird möglicherweise routinemäßig gewartet. Bitte aktualisieren Sie die Seite oder versuchen Sie es in Kürze erneut."
+}

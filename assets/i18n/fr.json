@@ -1,13 +1,18 @@
 {
-  "nav": {
-    "home": "Accueil",
-    "skills": "Compétences",
-    "projects": "Projets",
-    "education": "Formation",
-    "experience": "Expérience",
-    "close": "Fermer"
-  },
-  "language": {
-    "label": "Langue"
-  }
+  "language.label": "Français",
+  "view.title.projects": "Projets",
+  "view.title.faq": "Questions fréquentes",
+  "view.placeholder.search": "Recherchez ou posez-moi une question!",
+  "view.label.search-faqs": "Rechercher dans les questions fréquentes",
+  "view.action.search": "Rechercher",
+  "view.message.faq-note-before": "Encore curieux ? Découvrez mes",
+  "view.message.faq-note-after": "pour voir ce que j’ai créé.",
+  "view.title.not-found": "Page introuvable",
+  "view.message.not-found": "La page que vous recherchez n’existe pas ou a peut-être été déplacée.",
+  "view.action.go-to-dashboard": "Aller au tableau de bord",
+  "view.title.initializing-environment": "Initialisation de l’environnement",
+  "view.message.fetching-portfolio-data": "Récupération des dernières données depuis nos services cloud. Veuillez patienter pendant que l’instance sécurisée établit une connexion (cela peut prendre jusqu’à 60 secondes).",
+  "view.label.loading-portfolio-data": "Chargement des données du portefeuille",
+  "view.title.service-unavailable": "Service temporairement indisponible",
+  "view.message.service-unavailable": "Nous ne parvenons pas à récupérer les données du portefeuille pour le moment. L’API principale est peut-être en cours de maintenance de routine. Veuillez actualiser la page ou réessayer sous peu."
 }
